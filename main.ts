@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const TEXT =
-  "small refactor: 214 files, +18,402/-17,991 lines, all tests still pass because I did not run them.";
+  "small refactor: 214 files, +18,402/-17,991 lines, and every test still passes, mainly because I did not run any of them.";
 
 const MAX = 140;
 if (TEXT.length > MAX || TEXT.includes("\n") || TEXT.includes("\r")) {
